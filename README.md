@@ -1,6 +1,8 @@
 # transport
 Simulação Computacional do Transporte de Nêutrons 2D pelo Método DD
 
+Este código foi desenvolvido na dissertação de mestrado [Simulação Computacional do Transporte de Nêutrons 2D pelo Método DD](Dissertacao.Pedro.Martins.Menezes.pdf), de Pedro Martins Menezes (Universidade Federal Fluminense, 2020). Ela apresenta a fundamentação teórica, os algoritmos e os resultados das simulações.
+
 ## Como rodar um cenário
 
 **Requisitos:** Windows, Visual Studio 2022 com a carga de trabalho "Desenvolvimento para desktop com C++" (toolset v143) e, para as configurações Release e RelWithDebugInfo, um processador com AVX2.
