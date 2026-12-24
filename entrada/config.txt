@@ -1,2 +1,2 @@
-Cenario = Cenario0
+Cenario = Cenario3
 RodarPython = python.exe python/posSimulacao.py
