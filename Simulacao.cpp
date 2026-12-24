@@ -19,8 +19,6 @@
 #include "DataAccess.h"
 #include "ConfigReader.h"
 #include "FileWriter.h"
-//#include <tbb/task_group.h>
-//#include <tbb/tick_count.h>
 #pragma warning (disable : 4482)
 using namespace std;
 
@@ -216,7 +214,6 @@ void SalvarResiduo()
 
 void Start()
 {
-	//tbb::tick_count mainStartTime = tbb::tick_count::now();
 	const clock_t begin_time = clock();
 	#pragma region Entrada de Dados
 	ConfigReader reader;

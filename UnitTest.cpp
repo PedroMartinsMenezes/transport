@@ -6,10 +6,6 @@
 #include "FileWriter.h"
 #pragma warning (disable : 4231)
 #pragma warning (disable : 3180)
-//#include <mgl2/base.h>
-//#include <mgl2/mgl.h>
-//#include <mgl2/font.h>
-//#include <mgl2/eval.h>
 #include "Config.h"
 #include "Dimension.h"
 #include "Simulacao.h"
@@ -96,56 +92,6 @@ void UnitTest::RunTest(string test)
 	else if (test == "Test_Scatter2DAniso_ToG1_FromOthers")
 		Test_Scatter2DAniso_ToG1_FromOthers();
 }
-
-#pragma region Test MathGL
-//void CampoEscalar2D(mglGraph *gr)
-//{
-//	mglData a;
-//	long n = 30, m = 30;
-//	a.Create(n, m);
-//	for (long j = 0; j<m; j++)	for (long i = 0; i<n; i++)
-//	{
-//		double x = i / (n - 1.), y = j / (m - 1.);
-//		long i0 = i + n*j;
-//		a.a[i0] = 0.6*sin(2 * M_PI*x)*sin(3 * M_PI*y) + 0.4*cos(3 * M_PI*x*y);		
-//	}
-//
-//	//Adiciona o título
-//	//gr->Title("Campo Escalar 2D");
-//	
-//	//Coloca o contorno e pontilhado ao redor da imagem
-//	gr->Box();
-//
-//	//Plota a imagem na superfície de desenho
-//	gr->Dens(a);
-//}
-
-//void TestMathGL()
-//{
-//	mglGraph* gr = new mglGraph();
-//
-//	//Define a largura e altura da superfície de desenho
-//	gr->SetSize(600, 600);
-//
-//	//define a qualidade padrão de desenho
-//	gr->SetQuality(MGL_DRAW_NORM);
-//
-//	//gr->VertexColor(false);
-//	//gr->Compression(false);
-//
-//	//gr->DefaultPlotParam();
-//
-//	//limpa a superfície de desenho
-//	gr->Clf();
-//
-//	CampoEscalar2D(gr);
-//	
-//	//Salva a superfície no arquivo de imagem
-//	gr->WriteBMP("CampoEscalar2D.bmp");
-//
-//	delete gr;
-//}
-#pragma endregion
 
 #pragma region Test_Thread
 // A dummy function 

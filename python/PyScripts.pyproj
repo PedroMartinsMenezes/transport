@@ -24,9 +24,6 @@
   <PropertyGroup>
     <VisualStudioVersion Condition=" '$(VisualStudioVersion)' == '' ">10.0</VisualStudioVersion>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)' == 'ReleaseDebug' ">
-    <OutputPath>bin\ReleaseDebug\</OutputPath>
-  </PropertyGroup>
   <ItemGroup>
     <Compile Include="comparaSaidas.py" />
     <Compile Include="exibeDose.py" />

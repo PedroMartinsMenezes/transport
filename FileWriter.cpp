@@ -8,10 +8,6 @@
 #include <cstdlib>
 #pragma warning (disable : 4231)
 #pragma warning (disable : 3180)
-//#include <mgl2/base.h>
-//#include <mgl2/mgl.h>
-//#include <mgl2/font.h>
-//#include <mgl2/eval.h>
 using namespace std;
 
 
@@ -167,69 +163,7 @@ void FileWriter::WriteVTK(std::string filename, Dimension3<double>& data)
 	writer.close();
 }
 
-//Escreve arquivo ".bmp" usando o MathGL
+//Sem efeito: a geração de ".bmp" não está implementada
 void FileWriter::WriteBMP(std::string filename, Dimension3<double>& data)
 {
-	////Extensão para Tecplot
-	//int linhas	= data.n2;	//Número de linhas
-	//int colunas = data.n1;	//Número de colunas
-	//int planos	= data.n3;	//Número de planos
-	//int digits  = 1 + (int)log10((double)planos);
-
-	//mglGraph* gr = new mglGraph();
-	//mglData image;
-
-	////Define a largura e altura da superfície de desenho
-	//gr->SetSize(600, 600);
-
-	////define a qualidade padrão de desenho
-	//gr->SetQuality(MGL_DRAW_NORM);
-
-	//for (int k = 0; k < planos; k++)
-	//{
-	//	stringstream path;
-	//	path << filename << "-" << setw(digits) << setfill('0') << (k+1) << ".bmp";
-
-	//	//limpa a superfície de desenho
-	//	gr->Clf();
-
-	//	long n = colunas, m = linhas;
-	//	image.Create(n, m);
-
-	//	double minValue = DBL_MAX;
-	//	double maxValue = DBL_MIN;
-
-	//	for (long j = 0; j<m; j++)	for (long i = 0; i<n; i++)
-	//	{
-	//		if (data(i, j, k) < minValue) minValue = data(i, j, k);
-	//		if (data(i, j, k) > maxValue) maxValue = data(i, j, k);
-	//	}
-
-	//	double delta = maxValue - minValue;
-	//	if (abs(delta) <= DBL_EPSILON) delta = 1;
-
-	//	for (long j = 0; j<m; j++)	for (long i = 0; i<n; i++)
-	//	{
-	//		//obtém o valor normalizado entre -1 e +1
-	//		double value = -1 + 2*((data(i, j, k) - minValue)/(delta));
-	//		
-	//		//grava o valor na imagem do MathGL
-	//		long ind = i + n*j;
-	//		image.a[ind] = value;
-	//	}
-
-	//	//Adiciona o título
-	//	//gr->Title("Campo Escalar 2D");
-	//
-	//	//Coloca o contorno e pontilhado ao redor da imagem
-	//	gr->Box();
-
-	//	//Plota a imagem na superfície de desenho
-	//	gr->Dens(image);
-	//
-	//	//Salva a superfície no arquivo de imagem
-	//	gr->WriteBMP(path.str().c_str());
-	//}
-
-	//delete gr;
 }

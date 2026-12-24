@@ -354,3 +354,7 @@ MigrationBackup/
 
 # PSYQ files
 *.cpe
+
+# Simulacao
+/Simulacao.exe
+RelWithDebugInfo/
