@@ -1,0 +1,5 @@
+NDB:        1
+NQ:        3
+NG,NZ,IZLX,IZLY:       30       2       5       5
+IST1,IST2,IST3,IST4:        1       2       3       4
+COUT,COIN,COKE:   0.000E+000  1.000E-006  0.000E+000

@@ -1,0 +1,9 @@
+#coeficientes da quadatura SN
+#mu		Componente x da ordenada discreta
+#eta	Componente y da ordenada discreta
+#w		Peso da ordenada discreta na quadratura
+
+#mu			eta			w
+0.3500212	0.3500212	0.3333333
+0.3500212	0.8688903	0.3333333
+0.8688903	0.3500212	0.3333333

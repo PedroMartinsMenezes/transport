@@ -1,0 +1,123 @@
+#==========================================================
+# Material: Tecido Equivalente (Com Boro)
+# (I,J,M,G) = (180,180,12,30)
+# Tumor: Quadrado centralizado
+#==========================================================
+
+#DIMENSOES (1: 1D, 2: 2D)
+NumDimensoesEspaciais = 2
+
+#Ordem da Quadratura angular: 4/6/8. (Método Sn). Ordenadas Discretas = N*(N+2)/2 = 12
+OrdemQuadratura = 4
+
+#Ordem do Espalhamento (Método Pn). Cálculos dos P0, P1, P2, P3
+OrdemEspalhamento = 3
+
+#tipo do espalhamento (0: Deterministico, 1: Estocástico)
+TipoEspalhamento = 0
+
+#número de grupos de energia
+NumGrupos = 30
+
+#número de materiais do domínio (2: Sadio, Doente)
+NumMateriais = 2
+
+# Geometria do Tumor (0: Retangular, 1: Circular)
+GeometriaTumor = 0
+
+# Geometria do Dominio (0: Retangular, 1: Circular)
+GeometriaDominio = 0
+
+# Executa o python para gerar as imagens de saída
+RodarPython =
+
+# Roda a simulação com a lógica do código do F77
+ModoFortran = 1
+
+#tolerância
+Tolerancia = 1.0e-06
+
+#Seção de Choque de Absorção do Boro
+Sigma_A					= entrada/Secoes_Abs/Boro.SigmaA.120ppm.dat
+
+#Tecido Sadio (seções de choque)
+Tecido1_SigmaT			= entrada/dados_homogeneos/SC_total_homog/Tecido1.XST.dat
+Tecido1_SigmaS0			= entrada/dados_homogeneos/Bloco_P0/Tecido1.XS0.dat
+Tecido1_SigmaS1			= entrada/dados_homogeneos/Bloco_P1/Tecido1.XS1.dat
+Tecido1_SigmaS2			= entrada/dados_homogeneos/Bloco_P2/Tecido1.XS2.dat
+Tecido1_SigmaS3			= entrada/dados_homogeneos/Bloco_P3/Tecido1.XS3.dat
+
+#Tecido Borado (seções de choque)
+Tecido2_SigmaT			= entrada/Secoes_BCHNO/Sigma_T/Tecido2.XST.120ppm.dat
+Tecido2_SigmaS0			= entrada/Secoes_BCHNO/Sigma_S0/Tecido2.XS0.120ppm.dat
+Tecido2_SigmaS1			= entrada/Secoes_BCHNO/Sigma_S1/Tecido2.XS1.120ppm.dat
+Tecido2_SigmaS2			= entrada/Secoes_BCHNO/Sigma_S2/Tecido2.XS2.120ppm.dat
+Tecido2_SigmaS3			= entrada/Secoes_BCHNO/Sigma_S3/Tecido2.XS3.120ppm.dat
+
+#ITERACOES INTERNAS: 0) CONTROLE EM FLUXO. 1..N) NUMERO FIXO DE INTERNAS
+IteracoesInternas = 100
+Iteracoes		  = 42
+
+OrigemFluxoEsq			= 1
+OrigemFluxoEsqInicio	= 2
+OrigemFluxoEsqFim		= 4
+
+OrigemFluxoInf			= 0
+OrigemFluxoInfInicio	= 0
+OrigemFluxoInfFim		= 0
+
+OrigemFluxoDir			= 0
+OrigemFluxoDirInicio	= 0
+OrigemFluxoDirFim		= 0
+
+OrigemFluxoSup			= 0
+OrigemFluxoSupInicio	= 0
+OrigemFluxoSupFim		= 0
+
+#valor = 60*4 pra ficar equivalente ao Cenario1.
+PotenciaFonte           = 1
+
+MalhaNx					= 180
+MalhaNy					= 180
+MalhaNz					= 0
+
+MalhaSx					= 6
+MalhaSy					= 6
+MalhaSz					= 0
+
+TumorX					= 3
+TumorY					= 3
+TumorZ					= 0
+
+TumorSx					= 2
+TumorSy					= 2
+TumorSz					= 0
+
+ParallelSweep			= 0
+OptimizeMemory			= 0
+CalcularDose			= 1
+CalcularCrescimento		= 0
+
+#Gerar Z01.FLUXO.txt (Fluxo escalar médio)
+SalvarFluxoMedio = 1
+
+#Gerar PsiExt.txt (Fluxo angular externo nos centros)
+SalvarFluxoExterno = 0
+
+#Gerar PsiC.txt (Fluxo angular nos centros)
+SalvarFluxoAngularCentral = 0
+
+#Gerar Z02.PSIV.txt (Fluxo angular nas faces verticais)
+SalvarFluxoAngularVert = 0
+
+#Gerar Z03.PSIH.txt (Fluxo angular nas faces horizontais)
+SalvarFluxoAngularHoriz = 0
+
+#Gerar FluxoMedio.dat (Fluxo escalar médio - TecPlot)
+SalvarFluxoMedioTecPlot = 0
+
+#Gerar FluxoMedio.bmp (Fluxo escalar médio - MathGL)
+SalvarFluxoMedioBMP = 0
+
+#Gerar FluxoMedio.vtk (Fluxo escalar médio - ParaView)
+SalvarFluxoMedioVTK = 0

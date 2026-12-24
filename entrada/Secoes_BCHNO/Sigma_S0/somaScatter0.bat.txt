@@ -1,0 +1,1 @@
+matlab.exe -nodesktop -r "cd .\; try, run ('somaScatter0.m'); end; quit"

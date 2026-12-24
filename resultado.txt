@@ -1,0 +1,581 @@
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 2.572000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 2.534000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 2.583000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 25.114000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 2.546000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 1.963000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 1.918000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 1.924000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 1.892000. Iterações: 35
+
+Cenario: Cenario1
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0001115286, 0.1957103507)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -0.0777096  psiV -0.188501  psiH -0.187841 
+Tempo(s): 90.111008. Iterações: 35
+
+Cenario: Cenario1
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0001115286, 0.1957103507)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -0.0777096  psiV -0.188501  psiH -0.187841 
+Tempo(s): 90.642006. Iterações: 35
+
+Cenario: Cenario2
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1934677501)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.0824777496)
+Verificando Fluxos:  psi -0.0777098  psiV -0.188501  psiH -0.187841 
+Tempo(s): 86.635002. Iterações: 34
+
+Cenario: Cenario3
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000643, 0.1939421990)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.1407341274)
+Verificando Fluxos:  psi -0.0860105  psiV -0.188501  psiH -0.187841 
+Tempo(s): 92.958008. Iterações: 36
+
+Cenario: Cenario4
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1950332896)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.1218026501)
+Verificando Fluxos:  psi -0.0777101  psiV -0.188501  psiH -0.187841 
+Tempo(s): 113.549004. Iterações: 45
+
+Cenario: Cenario5
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1655062241)
+Doses (Mínimo, Máximo) = (0.0000000000, 4.7221177098)
+Verificando Fluxos:  psi -0.369127  psiV -0.452024  psiH -0.74534 
+Tempo(s): 113.699005. Iterações: 45
+
+Cenario: Cenario6
+Fluxo Escalar 2D: Grade(60 x 60). Grupos(30). Direções(40) Isotropico(on) Potencia(480.000000)
+Fluxos (Mínimo, Máximo) = (0.0000021945, 1.5864028599)
+Doses (Mínimo, Máximo) = (0.0000000000, 9.3366052401)
+Verificando Fluxos:  psi -0.327217  psiV -1.24944  psiH -1.19744 
+Tempo(s): 7.311000. Iterações: 47
+
+Cenario: Cenario7
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(480.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.3798191006)
+Doses (Mínimo, Máximo) = (0.0000000000, 4.4729214926)
+Verificando Fluxos:  psi -0.376197  psiV -0.446229  psiH -0.984221 
+Tempo(s): 98.580002. Iterações: 39
+
+Cenario: Cenario8
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(480.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.3310124482)
+Doses (Mínimo, Máximo) = (0.0000000000, 9.4442354196)
+Verificando Fluxos:  psi -0.738253  psiV -0.904049  psiH -1.49068 
+Tempo(s): 115.363007. Iterações: 45
+
+Cenario: Cenario9
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(60.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000161, 0.0484855497)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2851835318)
+Verificando Fluxos:  psi -0.0215026  psiV -0.0471253  psiH -0.0469604 
+Tempo(s): 91.699005. Iterações: 36
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000140730, 2.4621558083)
+Doses (Mínimo, Máximo) = (0.0000000000, 3.9067284270)
+Verificando Fluxos:  psi -1.08326  psiV -2.03636  psiH -2.16056 
+Tempo(s): 1.754000. Iterações: 33
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 0.919000. Iterações: 35
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000140730, 2.4621558083)
+Doses (Mínimo, Máximo) = (0.0000000000, 3.9067284270)
+Verificando Fluxos:  psi -1.08326  psiV -2.03636  psiH -2.16056 
+Tempo(s): 0.809000. Iterações: 33
+
+Cenario: Cenario9
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(60.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000161, 0.0484855497)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2851835318)
+Verificando Fluxos:  psi -0.0215026  psiV -0.0471253  psiH -0.0469604 
+Tempo(s): 43.176998. Iterações: 36
+
+Cenario: Cenario9
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(60.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000161, 0.0484855497)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2851835318)
+Verificando Fluxos:  psi -0.0215026  psiV -0.0471253  psiH -0.0469604 
+Tempo(s): 43.257999. Iterações: 36
+
+Cenario: Cenario9
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(60.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000161, 0.0484855497)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2851835318)
+Verificando Fluxos:  psi -0.0215026  psiV -0.0471253  psiH -0.0469604 
+Tempo(s): 44.186001. Iterações: 36
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0015577473, 2.4802686399)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -1.08323  psiV -2.03636  psiH -2.16056 
+Tempo(s): 0.821000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 2.4766022040)
+Doses (Mínimo, Máximo) = (0.0000000000, 3.8626917424)
+Verificando Fluxos:  psi -1.08328  psiV -2.03636  psiH -2.16056 
+Tempo(s): 0.873000. Iterações: 35
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 2.4434603654)
+Doses (Mínimo, Máximo) = (0.0000000000, 12.8786778767)
+Verificando Fluxos:  psi -2.84713  psiV -4.94503  psiH -3.50037 
+Tempo(s): 0.981000. Iterações: 40
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6108650913)
+Doses (Mínimo, Máximo) = (0.0000000000, 3.2196694692)
+Verificando Fluxos:  psi -0.711784  psiV -1.23626  psiH -0.875092 
+Tempo(s): 1.006000. Iterações: 40
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 2.4434603654)
+Doses (Mínimo, Máximo) = (0.0000000000, 12.8786778767)
+Verificando Fluxos:  psi -2.84713  psiV -4.94503  psiH -3.50037 
+Tempo(s): 1.213000. Iterações: 40
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 2.4434603654)
+Doses (Mínimo, Máximo) = (0.0000000000, 12.8786778767)
+Verificando Fluxos:  psi -2.84713  psiV -4.94503  psiH -3.50037 
+Tempo(s): 1.096000. Iterações: 40
+
+Cenario: Cenario14
+Fluxo Escalar 2D: Grade(270 x 270). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6538725224)
+Doses (Mínimo, Máximo) = (0.0000000000, 8.7410651656)
+Verificando Fluxos:  psi -0.250038  psiV -0.515126  psiH -0.515015 
+Tempo(s): 306.915009. Iterações: 101
+
+Cenario: Cenario14
+Fluxo Escalar 2D: Grade(270 x 270). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6538725224)
+Doses (Mínimo, Máximo) = (0.0000000000, 8.5683683109)
+Verificando Fluxos:  psi -0.250038  psiV -0.515126  psiH -0.515015 
+Tempo(s): 319.130005. Iterações: 101
+
+Cenario: Cenario14
+Fluxo Escalar 2D: Grade(270 x 270). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6538725224)
+Doses (Mínimo, Máximo) = (0.0000000000, 8.5683683109)
+Verificando Fluxos:  psi -0.250038  psiV -0.515126  psiH -0.515015 
+Tempo(s): 359.626007. Iterações: 100
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6155389521)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.7976383454)
+Verificando Fluxos:  psi -0.270814  psiV -0.509091  psiH -0.54014 
+Tempo(s): 0.863000. Iterações: 33
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6155389521)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.7976383454)
+Verificando Fluxos:  psi -0.270814  psiV -0.509091  psiH -0.54014 
+Tempo(s): 0.828000. Iterações: 33
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.6139957695)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.7789477172)
+Verificando Fluxos:  psi -0.270817  psiV -0.509091  psiH -0.54014 
+Tempo(s): 0.800000. Iterações: 32
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1469456166)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2050573958)
+Verificando Fluxos:  psi -0.105502  psiV -0.116539  psiH -0.156312 
+Tempo(s): 0.856000. Iterações: 33
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341880)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.826000. Iterações: 32
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2197629719)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0687640804)
+Verificando Fluxos:  psi -0.104541  psiV -0.153438  psiH -0.116055 
+Tempo(s): 0.053000. Iterações: 1
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2197629719)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0687640804)
+Verificando Fluxos:  psi -0.104541  psiV -0.153438  psiH -0.116055 
+Tempo(s): 0.049000. Iterações: 1
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341880)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.826000. Iterações: 32
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341880)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.962000. Iterações: 32
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341880)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.803000. Iterações: 32
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341880)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.807000. Iterações: 32
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341881)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.842000. Iterações: 33
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.2438341881)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2654272485)
+Verificando Fluxos:  psi -0.10547  psiV -0.156278  psiH -0.116487 
+Tempo(s): 0.841000. Iterações: 33
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 21.941000. Iterações: 36
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 22.445000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 22.371000. Iterações: 36
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 22.819000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 22.914000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 23.231001. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 23.485001. Iterações: 37
+
+Cenario: Cenario11
+Fluxo Escalar 2D: Grade(180 x 180). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0482588833)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2959298795)
+Verificando Fluxos:  psi -0.0193487  psiV -0.0234198  psiH -0.0201462 
+Tempo(s): 57.784000. Iterações: 42
+
+Cenario: Cenario12
+Fluxo Escalar 2D: Grade(240 x 240). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0365162135)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2975570770)
+Verificando Fluxos:  psi -0.0149419  psiV -0.0177547  psiH -0.0153544 
+Tempo(s): 95.832001. Iterações: 37
+
+Cenario: Cenario13
+Fluxo Escalar 2D: Grade(300 x 300). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0293669031)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2972620261)
+Verificando Fluxos:  psi -0.0122215  psiV -0.014305  psiH -0.0125284 
+Tempo(s): 201.901993. Iterações: 50
+
+Cenario: Cenario14
+Fluxo Escalar 2D: Grade(360 x 360). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0245580158)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2956372620)
+Verificando Fluxos:  psi -0.0103546  psiV -0.0120108  psiH -0.0105957 
+Tempo(s): 291.832001. Iterações: 50
+
+Cenario: Cenario15
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 23.655001. Iterações: 38
+
+Cenario: Cenario16
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 24.502001. Iterações: 39
+
+Cenario: Cenario17
+Fluxo Escalar 2D: Grade(90 x 90). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0932594166)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2924939235)
+Verificando Fluxos:  psi -0.0384964  psiV -0.048486  psiH -0.040106 
+Tempo(s): 12.036000. Iterações: 32
+
+Cenario: Cenario15
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(24) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0777877755)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2642059358)
+Verificando Fluxos:  psi -0.0382844  psiV -0.0492087  psiH -0.0393754 
+Tempo(s): 33.098000. Iterações: 38
+
+Cenario: Cenario16
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0808493692)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2757557684)
+Verificando Fluxos:  psi -0.0483193  psiV -0.0612145  psiH -0.0496003 
+Tempo(s): 49.666000. Iterações: 39
+
+Cenario: Cenario17
+Fluxo Escalar 2D: Grade(90 x 90). Grupos(30). Direções(144) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1121873116)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2664031642)
+Verificando Fluxos:  psi -0.0995745  psiV -0.142353  psiH -0.100738 
+Tempo(s): 64.397003. Iterações: 32
+
+Cenario: Cenario15
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(24) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0769956757)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2807541085)
+Verificando Fluxos:  psi -0.0386288  psiV -0.049571  psiH -0.039722 
+Tempo(s): 32.854000. Iterações: 38
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 23.250000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 22.385000. Iterações: 36
+
+Cenario: Cenario0
+Fluxo Escalar 2D: Grade(30 x 30). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0102332628)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0129824620)
+Verificando Fluxos:  psi -0.00451362  psiV -0.00848485  psiH -0.00900234 
+Tempo(s): 0.926000. Iterações: 32
+
+Cenario: Cenario1
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1957103507)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000000000)
+Verificando Fluxos:  psi -0.0777096  psiV -0.188501  psiH -0.187841 
+Tempo(s): 43.424999. Iterações: 35
+
+Cenario: Cenario2
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.1934677501)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.0215025638)
+Verificando Fluxos:  psi -0.0777098  psiV -0.188501  psiH -0.187841 
+Tempo(s): 42.200001. Iterações: 34
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 21.399000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 21.643999. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(off) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0711385617)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.2934316509)
+Verificando Fluxos:  psi -0.029058  psiV -0.0359004  psiH -0.0297403 
+Tempo(s): 29.635000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(on) Potencia(1.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 0.0816853415)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.1886320342)
+Verificando Fluxos:  psi -0.0273468  psiV -0.0339911  psiH -0.0281973 
+Tempo(s): 9.538000. Iterações: 37
+
+Cenario: Cenario10
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(12) Isotropico(on) Potencia(1000000000.000000)
+Fluxos (Mínimo, Máximo) = (0.0000000000, 3179832.9823702583)
+Doses (Mínimo, Máximo) = (0.0000000000, 10301045.6537946165)
+Verificando Fluxos:  psi -1.01741e+06  psiV -2.13826e+06  psiH -2.1403e+06 
+Tempo(s): 9.527000. Iterações: 37
+
+Simulação: 2020-04-11 12:04:08
+Cenario: Cenario2
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000005803, 0.1934677501)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.1721735568)
+Verificando Fluxos:  psi -0.0777098  psiV -0.188501  psiH -0.187841 
+Tempo(s): 41.890999. Iterações: 34
+
+Simulação: 2020-04-11 12:20:22
+Cenario: Cenario2
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000005803, 0.1934677501)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.1721735568)
+Verificando Fluxos:  psi -0.0777098  psiV -0.188501  psiH -0.187841 
+Tempo(s): 41.639999. Iterações: 34
+
+Simulação: 2020-04-11 12:44:27
+Cenario: Cenario3
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000012262, 0.1939421990)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.2591309023)
+Verificando Fluxos:  psi -0.0860105  psiV -0.188501  psiH -0.187841 
+Tempo(s): 43.986000. Iterações: 36
+
+Simulação: 2020-04-11 13:50:23
+Cenario: Cenario7
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(480.000000)
+Fluxos (Mínimo, Máximo) = (0.0000237827, 0.3798088726)
+Doses (Mínimo, Máximo) = (0.0000000000, 4.9874726724)
+Verificando Fluxos:  psi -0.377753  psiV -0.446227  psiH -0.985669 
+Tempo(s): 48.509998. Iterações: 39
+
+Simulação: 2020-04-12 21:23:03
+Cenario: Cenario5
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000127411, 0.1655062241)
+Doses (Mínimo, Máximo) = (0.0000000000, 5.3222017565)
+Verificando Fluxos:  psi -0.369127  psiV -0.452024  psiH -0.74534 
+Tempo(s): 57.014000. Iterações: 45
+
+Simulação: 2020-04-12 21:33:06
+Cenario: Cenario4
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000049710, 0.1950332896)
+Doses (Mínimo, Máximo) = (0.0000000000, 1.1455643906)
+Verificando Fluxos:  psi -0.0777101  psiV -0.188501  psiH -0.187841 
+Tempo(s): 54.834000. Iterações: 45
+
+Simulação: 2023-05-23 23:06:14
+Cenario: Cenario3
+Fluxo Escalar 2D: Grade(120 x 120). Grupos(30). Direções(40) Isotropico(off) Potencia(240.000000)
+Fluxos (Mínimo, Máximo) = (0.0000012262, 0.1939421990)
+Doses (Mínimo, Máximo) = (0.0000000000, 0.0000012591)
+Verificando Fluxos:  psi -0.0860105  psiV -0.188501  psiH -0.187841 
+Tempo(s): 144.358002. Iterações: 36

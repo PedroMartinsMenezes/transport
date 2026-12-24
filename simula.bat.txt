@@ -1,0 +1,5 @@
+echo %TIME% Inicio >> execucao.log
+python.exe python/Simulacoes.py
+echo %TIME% Fim >> execucao.log
+::"C:\Program Files (x86)\WinMerge\WinMergeU.exe" -x ".\saidas\Cenario2\" ".\saida\"
+pause

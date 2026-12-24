@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AutoVisualizer xmlns="http://schemas.microsoft.com/vstudio/debugger/natvis/2010">
+  <Type Name="Dimension1&lt;*&gt;">
+    <DisplayString>extent = {n1}</DisplayString>
+    <Expand>
+      <ArrayItems>
+        <Size>n1</Size>
+        <ValuePointer>arr</ValuePointer>
+      </ArrayItems>
+    </Expand>
+  </Type>
+  <Type Name="Dimension2&lt;*&gt;">
+    <DisplayString>extent = {n1} x {n2}</DisplayString>
+    <Expand>
+      <ArrayItems>
+        <Direction>Backward</Direction>
+        <Rank>2</Rank>
+        <Size>$i==0?n1:n2</Size>
+        <ValuePointer>arr</ValuePointer>
+      </ArrayItems>
+    </Expand>
+  </Type>
+  <Type Name="Dimension3&lt;*&gt;">
+    <DisplayString>extent = {n1} x {n2} x {n3}</DisplayString>
+    <Expand>
+      <ArrayItems>
+        <Direction>Backward</Direction>
+        <Rank>3</Rank>
+        <Size>$i==0?n1:($i==1?n2:n3)</Size>
+        <ValuePointer>arr</ValuePointer>
+      </ArrayItems>
+    </Expand>
+  </Type>
+  <Type Name="Dimension4&lt;*&gt;">
+    <DisplayString>extent = {n1} x {n2} x {n3} x {n4}</DisplayString>
+    <Expand>
+      <ArrayItems>
+        <Direction>Backward</Direction>
+        <Rank>4</Rank>
+        <Size>$i==0?n1:($i==1?n2:($i==2?n3:n4))</Size>
+        <ValuePointer>arr</ValuePointer>
+      </ArrayItems>
+    </Expand>
+  </Type>
+  <Type Name="Dimension5&lt;*&gt;">
+    <DisplayString>extent = {n1} x {n2} x {n3} x {n4} x {n5}</DisplayString>
+    <Expand>
+      <ArrayItems>
+        <Direction>Backward</Direction>
+        <Rank>5</Rank>
+        <Size>$i==0?n1:($i==1?n2:($i==2?n3:($i==3?n4:n5)))</Size>
+        <ValuePointer>arr</ValuePointer>
+      </ArrayItems>
+    </Expand>
+  </Type>
+</AutoVisualizer>

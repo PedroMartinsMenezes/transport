@@ -1,0 +1,11 @@
+echo %TIME% Inicio >> execucao.log
+python.exe python/exibeResiduo.py Cenario10
+python.exe python/exibeResiduo.py Cenario11
+python.exe python/exibeResiduo.py Cenario12
+python.exe python/exibeResiduo.py Cenario13
+python.exe python/exibeResiduo.py Cenario14
+python.exe python/exibeResiduo.py Cenario15
+python.exe python/exibeResiduo.py Cenario16
+python.exe python/exibeResiduo.py Cenario17
+echo %TIME% Fim >> execucao.log
+pause

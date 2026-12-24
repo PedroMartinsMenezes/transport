@@ -1,0 +1,27 @@
+
+
+Sigma_T = (	macrototalcarb 		+ 
+			macrototalhidrog 	+ 
+			macrototalnitrog 	+ 
+			macrototaloxig 		+ 
+			micro_total_boro10*densidade_boro10
+		)
+		
+		
+Onde densidade_boro10 está na tese: Tabela 4.2
+
+Concentração de Boro10 (ppm) 	|	Densidade Atômica x 10^24
+10 pmm							|	5.57E-7
+30 pmm							|	1.67E-6
+60 pmm							|	3.34E-6
+90 pmm							|	5.01E-6
+120 pmm							|	6.68E-6
+
+Outras concentrações:
+40 pmm							|	2.22E-6
+45 ppm							|	2.50E-6
+
+
+30 Grupos de Energia:
+Max: 	1.70E07 eV
+Min:  	1.39E-4

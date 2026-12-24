@@ -1,0 +1,57 @@
+1>------ Rebuild All started: Project: Simulacao, Configuration: Release x64 ------
+1>stdafx.cpp
+1>Config.cpp
+1>ConfigReader.cpp
+1>DataAccess.cpp
+1>Dimension.cpp
+1>FileWriter.cpp
+1>Fortran.cpp
+1>Simulacao.cpp
+1>Logger.cpp
+1>QuadratureSn.cpp
+1>Simulacao1D.cpp
+1>Simulacao3D.cpp
+1>UnitTest.cpp
+1>GAP REPORT LOG OPENED ON Wed Feb 26 22:37:46 2020
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao3D.cpp(176): 
+message #30513: (VECT) Insert a "#pragma ivdep" statement right before the loop at line 176 to vectorize the loop. 
+[VERIFY] Make sure that these arrays in the loop do not have unsafe cross-iteration dependencies: psi.n1, psi.arr, psi.n2, psi.n3, psi.n4. 
+A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop. 
+Make sure that there are no such dependencies, or that any cross-iteration dependencies can be safely ignored.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(1364): message #30519: 
+	(PAR) Insert a "#pragma parallel" statement right before the loop at line 1364 to parallelize the loop. 
+	[VERIFY] Make sure that these arrays in the loop do not have cross-iteration dependencies: w.arr, phi.arr, psi.arr, psi.n1, psi.n2, psi.n3, psi.n4, phi.n1, phi.n2. 
+	A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(930): message #30513: 
+	(VECT) Insert a "#pragma ivdep" statement right before the loop at line 930 to vectorize the loop. [VERIFY] Make sure that these arrays in the loop do not have unsafe cross-iteration dependencies: psi.arr, scatterCe.arr. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop. Make sure that there are no such dependencies, or that any cross-iteration dependencies can be safely ignored.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(1156): message #30519: (PAR) Insert a "#pragma parallel" statement right before the loop at line 1156 to parallelize the loop. [VERIFY] Make sure that these arrays in the loop do not have cross-iteration dependencies: Material.arr, Material.n1. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(1172): message #30519: (PAR) Insert a "#pragma parallel" statement right before the loop at line 1172 to parallelize the loop. [VERIFY] Make sure that these arrays in the loop do not have cross-iteration dependencies: Material.arr, Material.n1. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(1172): message #30525: 
+	(PAR) Insert a "#pragma loop count min(64)" statement right before the loop at line 1172 to parallelize the loop. 
+	[VERIFY] Make sure that the loop has a minimum of 64 iterations.
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(1158): message #30513: (VECT) Insert a "#pragma ivdep" statement right before the loop at line 1158 to vectorize the loop. [VERIFY] Make sure that these arrays in the loop do not have unsafe cross-iteration dependencies: Material.n1, Material.arr. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop. Make sure that there are no such dependencies, or that any cross-iteration dependencies can be safely ignored.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(750): message #30519: (PAR) Insert a "#pragma parallel" statement right before the loop at line 750 to parallelize the loop. [VERIFY] Make sure that these arrays in the loop do not have cross-iteration dependencies: mu.arr, w.arr, eta.arr. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(750): message #30525: (PAR) Insert a "#pragma loop count min(16)" statement right before the loop at line 750 to parallelize the loop. [VERIFY] Make sure that the loop has a minimum of 16 iterations.
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(975): message #30519: (PAR) Insert a "#pragma parallel" statement right before the loop at line 975 to parallelize the loop. [VERIFY] Make sure that these arrays in the loop do not have cross-iteration dependencies: Material.arr, psi.arr, w.arr, psiH.arr, SigS0.arr. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao3D.cpp(126): message #30513: (VECT) Insert a "#pragma ivdep" statement right before the loop at line 126 to vectorize the loop. [VERIFY] Make sure that these arrays in the loop do not have unsafe cross-iteration dependencies: mu.arr, psiF.arr, psiH.arr, psiV.arr, eta.arr, ksi.arr, psi.arr, psiHin, psiFin. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop. Make sure that there are no such dependencies, or that any cross-iteration dependencies can be safely ignored.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(833): message #30519: (PAR) Insert a "#pragma parallel" statement right before the loop at line 833 to parallelize the loop. [VERIFY] Make sure that these arrays in the loop do not have cross-iteration dependencies: mu.arr, scatterCe.arr, scatterCi.arr, eta.arr, w.arr. A cross-iteration dependency exists if a memory location is modified in an iteration of the loop and accessed (by a read or a write) in another iteration of the loop.
+1>
+1>C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Simulacao.cpp(833): message #30525: (PAR) Insert a "#pragma loop count min(16)" statement right before the loop at line 833 to parallelize the loop. [VERIFY] Make sure that the loop has a minimum of 16 iterations.
+1>Number of advice-messages emitted for this compilation session: 13.
+1>END OF GAP REPORT LOG
+1>Simulacao.vcxproj -> C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Release\Simulacao.exe
+1>O sistema não pode encontrar o arquivo especificado.
+1>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppCommon.targets(149,5): error MSB3073: The command "copy /Y "C:\dev\hg\mcct\Glioma\KEFSNXYP5_Visual Studio\KEFSNXYP5++\Release\Simulacao.exe" "Simulacao.exe"
+1>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppCommon.targets(149,5): error MSB3073: :VCEnd" exited with code 1.
+1>Done building project "Simulacao.vcxproj" -- FAILED.
+========== Rebuild All: 0 succeeded, 1 failed, 0 skipped ==========

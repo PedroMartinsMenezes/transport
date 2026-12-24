@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="prj">
+      <UniqueIdentifier>{1472dac4-2550-42d9-b2ce-3dc65eb2751d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entrada">
+      <UniqueIdentifier>{ab417f08-83d0-4a1f-b686-de197d48b7cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entrada\Quadratura">
+      <UniqueIdentifier>{eb7be4b9-a30d-409b-a6a2-2b6a32b5b46c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="entrada\Lq04.dat">
+      <Filter>Entrada\Quadratura</Filter>
+    </None>
+    <None Include="entrada\Lq06.dat">
+      <Filter>Entrada\Quadratura</Filter>
+    </None>
+    <None Include="entrada\Lq08.dat">
+      <Filter>Entrada\Quadratura</Filter>
+    </None>
+    <None Include="entrada\Lq16.dat">
+      <Filter>Entrada\Quadratura</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Simulacao.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Dimension.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="UnitTest.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DataAccess.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Logger.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ConfigReader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Enums.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>prj</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>prj</Filter>
+    </ClInclude>
+    <ClInclude Include="FileWriter.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="QuadratureSn.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Simulacao3D.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Simulacao1D.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Simulacao.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Dimension.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="UnitTest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DataAccess.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConfigReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>prj</Filter>
+    </ClCompile>
+    <ClCompile Include="FileWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QuadratureSn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Config.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Fortran.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Simulacao3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Simulacao1D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="entrada\cenario3.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario2.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario1.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario4.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario5.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario6.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario7.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario8.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario9.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario10.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario0.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario11.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\config.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario13.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario14.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario15.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario12.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario16.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+    <Text Include="entrada\cenario17.txt">
+      <Filter>Entrada</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="Tipos.natvis">
+      <Filter>prj</Filter>
+    </Natvis>
+  </ItemGroup>
+</Project>

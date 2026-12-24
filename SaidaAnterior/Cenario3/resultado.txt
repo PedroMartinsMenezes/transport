@@ -1,0 +1,15 @@
+{
+	"Cenario": "Cenario3",
+	"Iteracoes": 36,
+	"Tempo": 144.358002,
+	"Grade": [120,120],
+	"Grupos": 30,
+	"Direcoes": 40,
+	"Isotropico": "off",
+	"Potencia": 240.000000,
+	"FluxoMin": 0.000001,
+	"FluxoMax": 0.193942,
+	"DoseMin": 0.000000,
+	"DoseMax": 0.000001,
+	"FluxoNegativo": " psi -0.0860105  psiV -0.188501  psiH -0.187841 "
+}

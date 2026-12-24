@@ -1,0 +1,3 @@
+@rem Executa o Matlab para gerar as imagens dos fluxos escalares
+
+matlab.exe -nodesktop -r "cd .\; try, run ('exibeSurf.m'); end; quit"
